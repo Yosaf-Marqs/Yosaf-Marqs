@@ -2,15 +2,13 @@
 
 ### **`Desenvolvedor Iniciante`**
 
-Me chamo Yosaf Marques, tenho 21 anos, natural de Guarulhos-SP. Conclui meu ensino médio em Piedade-SP, integrado ao curso técnico em administração. Estou me graduando atualmente em Engenharia da Computação, na Universidade de Sorocaba (UNISO). Me interessei pelo mundo da tecnologia à pouco tempo, mas tenho contato desde de criança, e busco constantemente evoluir meu conhecimento nessa área tão abrangente.
+Me chamo Yosaf Marques, tenho 21 anos, natural de Guarulhos-SP. Concluí meu ensino médio em Piedade-SP, integrado ao curso técnico em administração. Estou me graduando atualmente em Engenharia da Computação, na Universidade de Sorocaba (UNISO). Me interessei pelo mundo da tecnologia à pouco tempo, mas tenho contato desde de criança, e busco constantemente evoluir meu conhecimento nessa área tão abrangente.
 
    <p align="left">
       <a href="">
-         <img alt="youtube views" title="YouTube views" src="https://custom-icon-badges.demolab.com/youtube/channel/views/UC2WHjPDvbE6O328n27ZGcfg?color=%23E2AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"/></a> 
+         <img alt="linkedIn" title="Me siga no LinkedIn" src=""/></a>
       <a href="">
-         <img alt="linkedIn" title="Follow me on LinkedIn" src=""/></a>
-      <a href="">
-         <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/github/stars/Yosaf-Marqs?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/></a>
+         <img alt="total stars" title="Total de Estrelas no GitHub" src="https://custom-icon-badges.demolab.com/github/stars/Yosaf-Marqs?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/></a>
    </p>
 
 ---
